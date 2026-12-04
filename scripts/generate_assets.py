@@ -160,13 +160,13 @@ def build_hero() -> str:
     </g>
 
     <!-- Top-right quick telemetry badges -->
-    <g transform="translate(812, 34)">
-      <rect width="166" height="30" rx="15" fill="#0d1117" fill-opacity="0.68" stroke="#00c2c6" stroke-opacity="0.45"/>
-      <text class="chip" x="83" y="19.5" text-anchor="middle">📱 App Store Live</text>
+    <g transform="translate(792, 34)">
+      <rect width="176" height="30" rx="15" fill="#0d1117" fill-opacity="0.68" stroke="#00c2c6" stroke-opacity="0.55"/>
+      <text class="chip" x="88" y="19.5" text-anchor="middle">🖥️ Portfolio.OS</text>
     </g>
-    <g transform="translate(990, 34)">
-      <rect width="162" height="30" rx="15" fill="#0d1117" fill-opacity="0.68" stroke="#a371f7" stroke-opacity="0.45"/>
-      <text class="chip" x="81" y="19.5" text-anchor="middle">🍎 2× Apple SSC</text>
+    <g transform="translate(980, 34)">
+      <rect width="172" height="30" rx="15" fill="#0d1117" fill-opacity="0.68" stroke="#3fb950" stroke-opacity="0.55"/>
+      <text class="chip" x="86" y="19.5" text-anchor="middle">📱 Voxyn · App Store</text>
     </g>
 
     <!-- Headline & Subtitle -->
@@ -275,9 +275,9 @@ def build_open_to_work(mode: str) -> str:
 def build_achievements(mode: str) -> str:
     t = THEMES[mode]
     rows = [
-        ("📱", "App Store Publisher", "Shipped Voxyn AI speech coach end-to-end", t["cyan"]),
+        ("📱", "App Store Publisher", "Shipped Voxyn AI speech coach end-to-end", t["green"]),
         ("🥇", "1st Place Winner", "Innovation Challenge · IoT Hydroponic System", t["gold"]),
-        ("🎓", "9.14 / 10 CGPA", "B.E. Software Eng · Team Lead @ Infosys (10 devs)", t["green"]),
+        ("🎓", "9.14 / 10 CGPA", "B.E. Software Eng · Team Lead @ Infosys (10 devs)", t["purple"]),
     ]
     row_svg = []
     for idx, (icon, bold_txt, desc_txt, accent) in enumerate(rows):
@@ -292,29 +292,29 @@ def build_achievements(mode: str) -> str:
             f"</text></g>"
         )
 
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 176" width="840" height="176" role="img" aria-label="2x Apple Swift Student Challenge participant, App Store Publisher, 1st Place Innovation Challenge, 9.14 CGPA">
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 176" width="840" height="176" role="img" aria-label="Portfolio.OS AI SaaS Platform, App Store Publisher of Voxyn, 1st Place Innovation Challenge, 9.14 CGPA">
   <defs>
-    <linearGradient id="goldBar" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="{t['gold']}"/>
-      <stop offset="100%" stop-color="{t['gold2']}"/>
+    <linearGradient id="accentBar" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="{t['cyan']}"/>
+      <stop offset="100%" stop-color="{t['blue']}"/>
     </linearGradient>
     <linearGradient id="shine" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.42"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.38"/>
       <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
     </linearGradient>
     <clipPath id="cardClip">
       <rect x="2" y="2" width="836" height="172" rx="14"/>
     </clipPath>
     <clipPath id="badgeClip">
-      <rect x="24" y="18" width="290" height="140" rx="10"/>
+      <rect x="20" y="18" width="292" height="140" rx="10"/>
     </clipPath>
   </defs>
   <style>
-    .cup {{
+    .iconFloat {{
       transform-box: fill-box;
       transform-origin: center;
-      animation: floatCup 2.6s ease-in-out infinite alternate;
+      animation: floatIcon 2.6s ease-in-out infinite alternate;
     }}
     .tw {{
       transform-box: fill-box;
@@ -322,7 +322,7 @@ def build_achievements(mode: str) -> str:
       animation: twinkle 2.2s ease-in-out infinite;
     }}
     .sh {{ animation: gleam 4.5s ease-in-out infinite; }}
-    @keyframes floatCup {{
+    @keyframes floatIcon {{
       0% {{ transform: translateY(0px); }}
       100% {{ transform: translateY(-4px); }}
     }}
@@ -331,35 +331,38 @@ def build_achievements(mode: str) -> str:
       50% {{ opacity: 1; transform: scale(1.15); }}
     }}
     @keyframes gleam {{
-      0%, 20% {{ transform: translateX(-160px); }}
-      80%, 100% {{ transform: translateX(360px); }}
+      0%, 20% {{ transform: translateX(-160px) skewX(-18deg); }}
+      80%, 100% {{ transform: translateX(360px) skewX(-18deg); }}
     }}
     @media (prefers-reduced-motion: reduce) {{
-      .cup, .tw, .sh {{ animation: none; }}
+      .iconFloat, .tw, .sh {{ animation: none; }}
     }}
   </style>
 
   <g clip-path="url(#cardClip)">
     <rect x="2" y="2" width="836" height="172" rx="14" fill="{t['bg2']}" stroke="{t['border']}" stroke-width="1.5"/>
-    <rect x="2" y="2" width="7" height="172" fill="url(#goldBar)"/>
+    <rect x="2" y="2" width="7" height="172" fill="url(#accentBar)"/>
 
-    <!-- Left trophy & 2x Apple SSC callout -->
-    <g class="cup" transform="translate(34, 42)">
-      <path d="M16 8 H44 V22 C44 31 38 37 30 39 C22 37 16 31 16 22 Z" fill="url(#goldBar)"/>
-      <path d="M16 12 H9 C9 21 12 25 17 26" fill="none" stroke="{t['gold']}" stroke-width="3" stroke-linecap="round"/>
-      <path d="M44 12 H51 C51 21 48 25 43 26" fill="none" stroke="{t['gold']}" stroke-width="3" stroke-linecap="round"/>
-      <rect x="27" y="39" width="6" height="10" fill="{t['gold2']}"/>
-      <rect x="20" y="49" width="20" height="5" rx="2.5" fill="url(#goldBar)"/>
+    <!-- Left Portfolio.OS Flagship SaaS Spotlight -->
+    <g transform="translate(28, 38)">
+      <g class="iconFloat">
+        <rect x="0" y="0" width="46" height="36" rx="7" fill="{t['bg']}" stroke="{t['cyan']}" stroke-width="2"/>
+        <line x1="0" y1="10" x2="46" y2="10" stroke="{t['cyan']}" stroke-width="1.5"/>
+        <circle cx="8" cy="5" r="1.6" fill="#ff5f56"/>
+        <circle cx="14" cy="5" r="1.6" fill="#ffbd2e"/>
+        <circle cx="20" cy="5" r="1.6" fill="#27c93f"/>
+        <path d="M14 19 L9 23 L14 27 M32 19 L37 23 L32 27 M26 17 L20 29" fill="none" stroke="{t['cyan']}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
     </g>
-    <path class="tw" d="M88 34 L90 39 L95 41 L90 43 L88 48 L86 43 L81 41 L86 39 Z" fill="{t['gold']}"/>
-    <path class="tw" style="animation-delay:-1.1s" d="M36 28 L37.5 31.5 L41 33 L37.5 34.5 L36 38 L34.5 34.5 L31 33 L34.5 31.5 Z" fill="{t['gold']}"/>
+    <path class="tw" d="M84 32 L85.8 36.2 L90 38 L85.8 39.8 L84 44 L82.2 39.8 L78 38 L82.2 36.2 Z" fill="{t['cyan']}"/>
 
     <g clip-path="url(#badgeClip)">
-      <text x="100" y="75" font-family="{FONT_SANS}" font-size="34" font-weight="900" fill="{t['gold']}" letter-spacing="-0.8">2× SWIFT</text>
-      <text x="104" y="99" font-family="{FONT_MONO}" font-size="11.5" font-weight="700" fill="{t['fg']}" letter-spacing="0.5">STUDENT CHALLENGE</text>
-      <text x="104" y="119" font-family="{FONT_SANS}" font-size="12.5" fill="{t['muted']}">Apple WWDC '25 &amp; '26</text>
-      <text x="36" y="146" font-family="{FONT_MONO}" font-size="11" fill="{t['subtle']}">Touch Therapy · ArthritisAIDE</text>
-      <rect class="sh" x="24" y="18" width="95" height="140" fill="url(#shine)" transform="skewX(-18)"/>
+      <text x="88" y="54" font-family="{FONT_MONO}" font-size="10.5" font-weight="700" fill="{t['green']}" letter-spacing="0.7">● LIVE AI SAAS PLATFORM</text>
+      <text x="88" y="83" font-family="{FONT_SANS}" font-size="29" font-weight="900" fill="{t['cyan']}" letter-spacing="-0.6">Portfolio.OS</text>
+      <text x="28" y="112" font-family="{FONT_SANS}" font-size="13" font-weight="600" fill="{t['fg']}">Resume → Live Portfolio Website</text>
+      <text x="28" y="134" font-family="{FONT_MONO}" font-size="11" fill="{t['muted']}">portfolioos.dev · Next.js + Prisma</text>
+      <text x="28" y="151" font-family="{FONT_MONO}" font-size="10.5" fill="{t['subtle']}">Dockerized Postgres · Playwright CI</text>
+      <rect class="sh" x="20" y="18" width="95" height="140" fill="url(#shine)"/>
     </g>
 
     <line x1="316" y1="22" x2="316" y2="154" stroke="{t['border']}" stroke-width="1"/>
@@ -495,21 +498,29 @@ def build_fullstack_orb(mode: str) -> str:
   <circle class="ring" style="animation-delay:-2.4s" cx="210" cy="148" r="66" fill="none" stroke="{t['blue']}" stroke-width="1.4"/>
 
   <!-- Satellite stack pills -->
-  <g class="sat" transform="translate(26, 62)">
-    <rect width="84" height="24" rx="12" fill="{t['bg']}" stroke="{t['cyan']}" stroke-opacity="0.65"/>
-    <text x="42" y="15.5" text-anchor="middle" font-family="{FONT_MONO}" font-size="10.5" font-weight="700" fill="{t['cyan']}">Next.js 15</text>
+  <g transform="translate(26, 62)">
+    <g class="sat">
+      <rect width="84" height="24" rx="12" fill="{t['bg']}" stroke="{t['cyan']}" stroke-opacity="0.65"/>
+      <text x="42" y="15.5" text-anchor="middle" font-family="{FONT_MONO}" font-size="10.5" font-weight="700" fill="{t['cyan']}">Next.js 15</text>
+    </g>
   </g>
-  <g class="sat" style="animation-delay:-0.8s" transform="translate(310, 62)">
-    <rect width="84" height="24" rx="12" fill="{t['bg']}" stroke="{t['orange']}" stroke-opacity="0.65"/>
-    <text x="42" y="15.5" text-anchor="middle" font-family="{FONT_MONO}" font-size="10.5" font-weight="700" fill="{t['orange']}">SwiftUI</text>
+  <g transform="translate(310, 62)">
+    <g class="sat" style="animation-delay:-0.8s">
+      <rect width="84" height="24" rx="12" fill="{t['bg']}" stroke="{t['orange']}" stroke-opacity="0.65"/>
+      <text x="42" y="15.5" text-anchor="middle" font-family="{FONT_MONO}" font-size="10.5" font-weight="700" fill="{t['orange']}">SwiftUI</text>
+    </g>
   </g>
-  <g class="sat" style="animation-delay:-1.6s" transform="translate(26, 212)">
-    <rect width="84" height="24" rx="12" fill="{t['bg']}" stroke="{t['purple']}" stroke-opacity="0.65"/>
-    <text x="42" y="15.5" text-anchor="middle" font-family="{FONT_MONO}" font-size="10.5" font-weight="700" fill="{t['purple']}">NestJS</text>
+  <g transform="translate(26, 212)">
+    <g class="sat" style="animation-delay:-1.6s">
+      <rect width="84" height="24" rx="12" fill="{t['bg']}" stroke="{t['purple']}" stroke-opacity="0.65"/>
+      <text x="42" y="15.5" text-anchor="middle" font-family="{FONT_MONO}" font-size="10.5" font-weight="700" fill="{t['purple']}">NestJS</text>
+    </g>
   </g>
-  <g class="sat" style="animation-delay:-2.2s" transform="translate(310, 212)">
-    <rect width="84" height="24" rx="12" fill="{t['bg']}" stroke="{t['green']}" stroke-opacity="0.65"/>
-    <text x="42" y="15.5" text-anchor="middle" font-family="{FONT_MONO}" font-size="10.5" font-weight="700" fill="{t['green']}">Docker/K8s</text>
+  <g transform="translate(310, 212)">
+    <g class="sat" style="animation-delay:-2.2s">
+      <rect width="84" height="24" rx="12" fill="{t['bg']}" stroke="{t['green']}" stroke-opacity="0.65"/>
+      <text x="42" y="15.5" text-anchor="middle" font-family="{FONT_MONO}" font-size="10.5" font-weight="700" fill="{t['green']}">Docker/K8s</text>
+    </g>
   </g>
 
   <!-- Glowing core sphere + inner waveform -->
@@ -577,7 +588,7 @@ def build_architecture(mode: str) -> str:
   <rect class="pulse" x="38" y="182" width="148" height="78" rx="9" fill="{t['bg2']}" stroke="{t['orange']}" stroke-width="1.5"/>
   <text x="50" y="205" font-family="{FONT_SANS}" font-size="13" font-weight="700" fill="{t['fg']}">📱 Native iOS App</text>
   <text x="50" y="224" font-family="{FONT_MONO}" font-size="10.5" fill="{t['muted']}">SwiftUI · UIKit · Vision</text>
-  <text x="50" y="241" font-family="{FONT_MONO}" font-size="10.5" fill="{t['orange']}">Voxyn · FMS · SSC</text>
+  <text x="50" y="241" font-family="{FONT_MONO}" font-size="10.5" fill="{t['orange']}">Voxyn · FMS · Rehab</text>
 
   <!-- Column 2: API & Real-time Core -->
   <rect x="238" y="54" width="356" height="222" rx="12" fill="{t['bg']}" stroke="{t['green']}" stroke-opacity="0.55" stroke-dasharray="5 3"/>
@@ -724,8 +735,8 @@ def build_neofetch(mode: str) -> str:
         ("Role", "Full-Stack Intern @ Locofast"),
         ("Lead", "Team Lead @ Infosys (10 engineers)"),
         ("Degree", "B.E. SE @ Chitkara (9.14/10 CGPA)"),
-        ("Shipped", "Portfolio.OS · Voxyn (App Store)"),
-        ("Awards", "2× Apple SSC ('25, '26) · 1st IoT"),
+        ("SaaS", "portfolioos.dev (Resume → Portfolio)"),
+        ("Shipped", "Voxyn live on Apple App Store"),
         ("Web/API", "Next.js · NestJS · TS · Prisma"),
         ("Mobile", "Swift · SwiftUI · UIKit · Vision"),
         ("Infra", "Docker · K8s · Terraform · AWS"),
@@ -852,13 +863,13 @@ def main() -> None:
             f"card-touch-therapy-{mode}.svg",
             build_project_card(
                 mode,
-                badge="APPLE SSC '25",
+                badge="ON-DEVICE VISION AI",
                 title="Touch Therapy",
                 subtitle="Vision-Guided Stroke Rehabilitation",
                 bullets=[
                     "On-device Apple Vision pose & hand tracking",
                     "Interactive guided motor-recovery exercises",
-                    "Built for WWDC25 Swift Student Challenge",
+                    "Zero-cloud-latency native SwiftUI experience",
                 ],
                 tags=["Swift", "Vision", "SwiftUI", "CoreML"],
                 accent_key="purple",

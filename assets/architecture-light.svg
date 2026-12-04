@@ -42,7 +42,7 @@
   <rect class="pulse" x="38" y="182" width="148" height="78" rx="9" fill="#f6f8fa" stroke="#bc4c00" stroke-width="1.5"/>
   <text x="50" y="205" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#1f2328">📱 Native iOS App</text>
   <text x="50" y="224" font-family="'SFMono-Regular', ui-monospace, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#57606a">SwiftUI · UIKit · Vision</text>
-  <text x="50" y="241" font-family="'SFMono-Regular', ui-monospace, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#bc4c00">Voxyn · FMS · SSC</text>
+  <text x="50" y="241" font-family="'SFMono-Regular', ui-monospace, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#bc4c00">Voxyn · FMS · Rehab</text>
 
   <!-- Column 2: API & Real-time Core -->
   <rect x="238" y="54" width="356" height="222" rx="12" fill="#ffffff" stroke="#1a7f37" stroke-opacity="0.55" stroke-dasharray="5 3"/>

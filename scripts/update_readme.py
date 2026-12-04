@@ -24,7 +24,7 @@ CURATED_DESCRIPTIONS = {
     "VedaAI-Assignment": "Full-stack TypeScript web application deployed on Vercel",
     "ai-resume-analyzer": "AI-powered resume scoring & feedback analyzer in TypeScript",
     "FMS": "Real-time iOS fleet management app in SwiftUI, Firebase & MapKit",
-    "TouchTherapy": "WWDC25 Swift Student Challenge Vision-guided rehab app",
+    "TouchTherapy": "On-device Apple Vision stroke rehabilitation iOS app",
     "robot-controller-api": "RESTful robot navigation & control backend built in C# / .NET",
 }
 

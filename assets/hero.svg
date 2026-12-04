@@ -76,13 +76,13 @@
     </g>
 
     <!-- Top-right quick telemetry badges -->
-    <g transform="translate(812, 34)">
-      <rect width="166" height="30" rx="15" fill="#0d1117" fill-opacity="0.68" stroke="#00c2c6" stroke-opacity="0.45"/>
-      <text class="chip" x="83" y="19.5" text-anchor="middle">📱 App Store Live</text>
+    <g transform="translate(792, 34)">
+      <rect width="176" height="30" rx="15" fill="#0d1117" fill-opacity="0.68" stroke="#00c2c6" stroke-opacity="0.55"/>
+      <text class="chip" x="88" y="19.5" text-anchor="middle">🖥️ Portfolio.OS</text>
     </g>
-    <g transform="translate(990, 34)">
-      <rect width="162" height="30" rx="15" fill="#0d1117" fill-opacity="0.68" stroke="#a371f7" stroke-opacity="0.45"/>
-      <text class="chip" x="81" y="19.5" text-anchor="middle">🍎 2× Apple SSC</text>
+    <g transform="translate(980, 34)">
+      <rect width="172" height="30" rx="15" fill="#0d1117" fill-opacity="0.68" stroke="#3fb950" stroke-opacity="0.55"/>
+      <text class="chip" x="86" y="19.5" text-anchor="middle">📱 Voxyn · App Store</text>
     </g>
 
     <!-- Headline & Subtitle -->
