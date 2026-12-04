@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 410 348" width="410" height="348" role="img" aria-label="Recent engineering activity across Kanishq Mehta's public repositories">
+  <style>
+    .live { animation: blink 2s ease-in-out infinite; }
+    .ping {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: ripple 2.2s ease-out infinite;
+    }
+    @keyframes blink {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.3; }
+    }
+    @keyframes ripple {
+      0% { transform: scale(0.8); opacity: 0.9; }
+      100% { transform: scale(2.2); opacity: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .live, .ping { animation: none; }
+    }
+  </style>
+
+  <rect x="1.5" y="1.5" width="407" height="345" rx="14" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+  <path d="M2 15 Q2 2 15 2 H395 Q408 2 408 15 V38 H2 Z" fill="#161b22"/>
+  <line x1="2" y1="38" x2="408" y2="38" stroke="#30363d"/>
+
+  <!-- Header -->
+  <circle class="live" cx="22" cy="20" r="4.5" fill="#3fb950"/>
+  <text x="34" y="24" font-family="'SFMono-Regular', ui-monospace, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="700" fill="#e6edf3" letter-spacing="0.4">RECENT REPOSITORY ACTIVITY</text>
+  <text x="390" y="23.5" text-anchor="end" font-family="'SFMono-Regular', ui-monospace, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="600" fill="#00c2c6">git log -n 5</text>
+
+  <!-- Vertical Git Commit Timeline Rail -->
+  <line x1="26" y1="68" x2="26" y2="264" stroke="#30363d" stroke-width="1.8" stroke-dasharray="3 3"/>
+
+  <!-- Repo Commit Rows -->
+  <circle class="ping" cx="26" cy="68" r="6" fill="none" stroke="#3fb950" stroke-width="1.6"/><circle cx="26" cy="68" r="4.2" fill="#3fb950"/><text x="44" y="71.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#e6edf3">Restaurant POS</text><g transform="translate(160.4, 57)"><rect width="82" height="17" rx="8.5" fill="#0d1117" stroke="#30363d"/><circle cx="9" cy="8.5" r="3.2" fill="#3178c6"/><text x="16" y="12" font-family="'SFMono-Regular', ui-monospace, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="600" fill="#8b949e">TypeScript</text></g><text x="390" y="71" text-anchor="end" font-family="'SFMono-Regular', ui-monospace, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="600" fill="#8b949e">Nov 2026</text><text x="44" y="89" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11.2" fill="#8b949e">Full-stack ordering &amp; kitchen workflow system</text><circle cx="26" cy="117" r="4.2" fill="#00c2c6"/><text x="44" y="120.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#e6edf3">Portfolio.OS</text><g transform="translate(145.2, 106)"><rect width="82" height="17" rx="8.5" fill="#0d1117" stroke="#30363d"/><circle cx="9" cy="8.5" r="3.2" fill="#3178c6"/><text x="16" y="12" font-family="'SFMono-Regular', ui-monospace, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="600" fill="#8b949e">TypeScript</text></g><text x="390" y="120" text-anchor="end" font-family="'SFMono-Regular', ui-monospace, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="600" fill="#8b949e">Oct 2026</text><text x="44" y="138" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11.2" fill="#8b949e">AI SaaS turning resumes into live portfolios</text><circle cx="26" cy="166" r="4.2" fill="#00c2c6"/><text x="44" y="169.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#e6edf3">Invoice System</text><g transform="translate(160.4, 155)"><rect width="82" height="17" rx="8.5" fill="#0d1117" stroke="#30363d"/><circle cx="9" cy="8.5" r="3.2" fill="#3178c6"/><text x="16" y="12" font-family="'SFMono-Regular', ui-monospace, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="600" fill="#8b949e">TypeScript</text></g><text x="390" y="169" text-anchor="end" font-family="'SFMono-Regular', ui-monospace, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="600" fill="#8b949e">Sep 2026</text><text x="44" y="187" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11.2" fill="#8b949e">Automated billing &amp; invoice workflow platform</text><circle cx="26" cy="215" r="4.2" fill="#00c2c6"/><text x="44" y="218.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#e6edf3">Voxyn · iOS</text><g transform="translate(137.6, 204)"><rect width="51" height="17" rx="8.5" fill="#0d1117" stroke="#30363d"/><circle cx="9" cy="8.5" r="3.2" fill="#f05138"/><text x="16" y="12" font-family="'SFMono-Regular', ui-monospace, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="600" fill="#8b949e">Swift</text></g><text x="390" y="218" text-anchor="end" font-family="'SFMono-Regular', ui-monospace, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="600" fill="#8b949e">Apr 2026</text><text x="44" y="236" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11.2" fill="#8b949e">AI public-speaking coach on Apple App Store</text><circle cx="26" cy="264" r="4.2" fill="#00c2c6"/><text x="44" y="267.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#e6edf3">AI Resume Analyzer</text><g transform="translate(190.8, 253)"><rect width="82" height="17" rx="8.5" fill="#0d1117" stroke="#30363d"/><circle cx="9" cy="8.5" r="3.2" fill="#3178c6"/><text x="16" y="12" font-family="'SFMono-Regular', ui-monospace, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="600" fill="#8b949e">TypeScript</text></g><text x="390" y="267" text-anchor="end" font-family="'SFMono-Regular', ui-monospace, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="600" fill="#8b949e">Aug 2025</text><text x="44" y="285" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11.2" fill="#8b949e">LLM resume scoring &amp; structured feedback tool</text>
+
+  <!-- Footer -->
+  <line x1="20" y1="302" x2="390" y2="302" stroke="#30363d" stroke-opacity="0.7"/>
+  <circle cx="26" cy="324" r="3.5" fill="#00c2c6"/>
+  <text x="36" y="327.5" font-family="'SFMono-Regular', ui-monospace, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10.2" fill="#8b949e">Auto-synced daily via GitHub Actions</text>
+  <text x="390" y="327.5" text-anchor="end" font-family="'SFMono-Regular', ui-monospace, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10.2" font-weight="600" fill="#00c2c6">36 repos ↗</text>
+</svg>

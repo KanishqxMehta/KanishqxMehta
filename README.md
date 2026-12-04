@@ -213,33 +213,28 @@ I'm a **Software Engineering undergraduate** (**CGPA 9.14/10**, Chitkara Univers
   <img alt="" src="https://raw.githubusercontent.com/KanishqxMehta/KanishqxMehta/main/assets/divider-light.svg?v=2" width="100%">
 </picture>
 
-<!-- 🕒 Recently Pushed + 🖥️ Terminal Neofetch -->
+<!-- 🕒 Recent Engineering Activity + 🖥️ Terminal Neofetch (Matched 410x348 Bento Pair) -->
+<h2 align="center">📡 Live repository feed &amp; build environment</h2>
+
 <table align="center" width="100%">
 <tr>
-<td width="50%" valign="top">
-
-<h3>🕒 Recently pushed</h3>
-<!-- recent_pushes starts -->
-
-- **[restraunt_system](https://github.com/KanishqxMehta/restraunt_system)** `TypeScript` — Full-stack TypeScript restaurant ordering & management system · _2026-11-11_
-- **[Portfolio.OS](https://github.com/KanishqxMehta/Portfolio.OS)** `TypeScript` — AI platform converting resumes into live customizable portfolios · _2026-10-29_
-- **[Invoice-System](https://github.com/KanishqxMehta/Invoice-System)** `TypeScript` — TypeScript invoicing, billing & workflow management platform · _2026-09-28_
-- **[VedaAI-Assignment](https://github.com/KanishqxMehta/VedaAI-Assignment)** `TypeScript` — Full-stack TypeScript web application deployed on Vercel · _2026-06-01_
-- **[Voxyn](https://github.com/KanishqxMehta/Voxyn)** `Swift` — AI public-speaking & fluency coach shipped on the Apple App Store · _2026-04-25_
-- **[ai-resume-analyzer](https://github.com/KanishqxMehta/ai-resume-analyzer)** `TypeScript` — AI-powered resume scoring & feedback analyzer in TypeScript · _2025-08-22_
-
-<!-- recent_pushes ends -->
-
-</td>
-<td width="50%" valign="top">
-
-<h3>🖥️ kanishq@build-lab</h3>
-
+<td width="50%" align="center" valign="top">
+<a href="https://github.com/KanishqxMehta?tab=repositories">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/KanishqxMehta/KanishqxMehta/main/assets/neofetch-dark.svg?v=2">
-  <img alt="kanishq@build-lab neofetch terminal summary: Full-Stack Intern at Locofast, Team Lead at Infosys, 9.14 CGPA at Chitkara, Portfolio.OS and Voxyn" src="https://raw.githubusercontent.com/KanishqxMehta/KanishqxMehta/main/assets/neofetch-light.svg?v=2" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/KanishqxMehta/KanishqxMehta/main/assets/recent-activity-dark.svg?v=3">
+  <img alt="Recent repository activity across Kanishq Mehta's public GitHub repositories" src="https://raw.githubusercontent.com/KanishqxMehta/KanishqxMehta/main/assets/recent-activity-light.svg?v=3" width="100%">
 </picture>
-
+</a>
+<p align="center"><a href="https://github.com/KanishqxMehta/Portfolio.OS"><b>Portfolio.OS</b></a> · <a href="https://github.com/KanishqxMehta/Voxyn"><b>Voxyn</b></a> · <a href="https://github.com/KanishqxMehta/Invoice-System"><b>Invoice System</b></a> · <a href="https://github.com/KanishqxMehta/ai-resume-analyzer"><b>Resume AI</b></a></p>
+</td>
+<td width="50%" align="center" valign="top">
+<a href="https://portfolioos.dev/p/kanishq-mehta">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/KanishqxMehta/KanishqxMehta/main/assets/neofetch-dark.svg?v=3">
+  <img alt="kanishq@build-lab neofetch terminal summary: Full-Stack Intern at Locofast, Team Lead at Infosys, Portfolio.OS and Voxyn" src="https://raw.githubusercontent.com/KanishqxMehta/KanishqxMehta/main/assets/neofetch-light.svg?v=3" width="100%">
+</picture>
+</a>
+<p align="center"><a href="https://portfolioos.dev/p/kanishq-mehta"><b>portfolioos.dev ↗</b></a> · <a href="https://linkedin.com/in/kanishq-mehta"><b>LinkedIn</b></a> · <a href="mailto:kanishqmehta06@gmail.com"><b>Email</b></a></p>
 </td>
 </tr>
 </table>

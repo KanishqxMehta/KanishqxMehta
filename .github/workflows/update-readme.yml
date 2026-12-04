@@ -1,4 +1,4 @@
-name: Update Profile README
+name: Update Profile Activity Card
 
 on:
   schedule:
@@ -6,7 +6,9 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths-ignore: ["README.md"]
+    paths:
+      - "scripts/update_readme.py"
+      - ".github/workflows/update-readme.yml"
 
 permissions:
   contents: write
@@ -20,7 +22,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Refresh "Recently pushed" section
+      - name: Refresh Recent Activity SVG cards
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python scripts/update_readme.py
@@ -28,6 +30,6 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add README.md
-          git diff --cached --quiet || git commit -m "chore: refresh recently pushed repos"
+          git add assets/recent-activity-dark.svg assets/recent-activity-light.svg
+          git diff --cached --quiet || git commit -m "chore: refresh recent repository activity cards"
           git push

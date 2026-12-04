@@ -712,41 +712,21 @@ def build_project_card(
 
 def build_neofetch(mode: str) -> str:
     t = THEMES[mode]
-    ascii_lines = [
-        "  ██╗  ██╗███╗   ███╗",
-        "  ██║ ██╔╝████╗ ████║",
-        "  █████╔╝ ██╔████╔██║",
-        "  ██╔═██╗ ██║╚██╔╝██║",
-        "  ██║  ██╗██║ ╚═╝ ██║",
-        "  ╚═╝  ╚═╝╚═╝     ╚═╝",
-        "   ┌───────────────┐ ",
-        "   │ WEB · iOS · AI│ ",
-        "   └───────────────┘ ",
-    ]
-    ascii_svg = []
-    for idx, line in enumerate(ascii_lines):
-        y = 92 + idx * 21
-        color = t["cyan"] if idx < 6 else t["green"]
-        ascii_svg.append(
-            f'<text x="26" y="{y}" font-family="{FONT_MONO}" font-size="12.5" font-weight="700" fill="{color}" xml:space="preserve">{escape(line)}</text>'
-        )
-
     specs = [
         ("Role", "Full-Stack Intern @ Locofast"),
-        ("Lead", "Team Lead @ Infosys (10 engineers)"),
-        ("Degree", "B.E. SE @ Chitkara (9.14/10 CGPA)"),
-        ("SaaS", "portfolioos.dev (Resume → Portfolio)"),
-        ("Shipped", "Voxyn live on Apple App Store"),
-        ("Web/API", "Next.js · NestJS · TS · Prisma"),
-        ("Mobile", "Swift · SwiftUI · UIKit · Vision"),
-        ("Infra", "Docker · K8s · Terraform · AWS"),
-        ("Contact", "kanishqmehta06@gmail.com"),
+        ("Lead", "Team Lead @ Infosys (10 devs)"),
+        ("SaaS", "portfolioos.dev · Next.js + AI"),
+        ("iOS", "Voxyn · Live on App Store"),
+        ("Degree", "B.E. SE · Chitkara (9.14 CGPA)"),
+        ("Stack", "TS · Swift · NestJS · Prisma"),
+        ("Data", "PostgreSQL · MySQL · Supabase"),
+        ("Infra", "Docker · K8s · Terraform · CI"),
     ]
     spec_svg = []
     for idx, (k, v) in enumerate(specs):
-        y = 112 + idx * 24
+        y = 120 + idx * 23
         spec_svg.append(
-            f'<text x="236" y="{y}" font-family="{FONT_MONO}" font-size="12.2" fill="{t["fg"]}">'
+            f'<text x="116" y="{y}" font-family="{FONT_MONO}" font-size="11.5" fill="{t["fg"]}">'
             f'<tspan font-weight="700" fill="{t["cyan"]}">{escape(k)}</tspan>'
             f'<tspan fill="{t["muted"]}">: </tspan>'
             f'<tspan>{escape(v)}</tspan>'
@@ -755,49 +735,72 @@ def build_neofetch(mode: str) -> str:
 
     swatches = ["#ff5f56", "#ffbd2e", "#3fb950", "#00c2c6", "#58a6ff", "#a371f7", "#f0883e", "#8b949e"]
     swatch_svg = [
-        f'<rect x="{236 + i * 24}" y="346" width="18" height="14" rx="3" fill="{c}"/>'
+        f'<rect x="{222 + i * 21}" y="315" width="15" height="12" rx="3" fill="{c}"/>'
         for i, c in enumerate(swatches)
     ]
 
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 390" width="840" height="390" role="img" aria-label="Terminal neofetch summary for Kanishq Mehta">
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 410 348" width="410" height="348" role="img" aria-label="Terminal neofetch summary for Kanishq Mehta">
+  <defs>
+    <linearGradient id="logoGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="{t['cyan']}"/>
+      <stop offset="55%" stop-color="{t['blue']}"/>
+      <stop offset="100%" stop-color="{t['green']}"/>
+    </linearGradient>
+  </defs>
   <style>
     .cur {{ animation: blinkCur 1.1s steps(1) infinite; }}
+    .pulseLogo {{ animation: softGlow 3s ease-in-out infinite alternate; }}
     @keyframes blinkCur {{
       0%, 49% {{ opacity: 1; }}
       50%, 100% {{ opacity: 0; }}
     }}
+    @keyframes softGlow {{
+      0% {{ opacity: 0.85; }}
+      100% {{ opacity: 1; }}
+    }}
     @media (prefers-reduced-motion: reduce) {{
-      .cur {{ animation: none; }}
+      .cur, .pulseLogo {{ animation: none; }}
     }}
   </style>
 
-  <rect x="2" y="2" width="836" height="386" rx="14" fill="{t['bg']}" stroke="{t['border']}" stroke-width="1.5"/>
-  <path d="M2 16 Q2 2 16 2 H824 Q838 2 838 16 V42 H2 Z" fill="{t['term_header']}"/>
-  <line x1="2" y1="42" x2="838" y2="42" stroke="{t['border']}"/>
+  <rect x="1.5" y="1.5" width="407" height="345" rx="14" fill="{t['bg2']}" stroke="{t['border']}" stroke-width="1.5"/>
+  <path d="M2 15 Q2 2 15 2 H395 Q408 2 408 15 V38 H2 Z" fill="{t['term_header']}"/>
+  <line x1="2" y1="38" x2="408" y2="38" stroke="{t['border']}"/>
 
   <!-- macOS traffic lights -->
-  <circle cx="24" cy="22" r="6" fill="#ff5f56"/>
-  <circle cx="44" cy="22" r="6" fill="#ffbd2e"/>
-  <circle cx="64" cy="22" r="6" fill="#27c93f"/>
-  <text x="420" y="26.5" text-anchor="middle" font-family="{FONT_MONO}" font-size="12" font-weight="600" fill="{t['muted']}">kanishq@build-lab: ~ — zsh</text>
+  <circle cx="20" cy="20" r="5" fill="#ff5f56"/>
+  <circle cx="36" cy="20" r="5" fill="#ffbd2e"/>
+  <circle cx="52" cy="20" r="5" fill="#27c93f"/>
+  <text x="210" y="24" text-anchor="middle" font-family="{FONT_MONO}" font-size="11" font-weight="600" fill="{t['muted']}">kanishq@build-lab — zsh</text>
 
-  <!-- Prompt line -->
-  <text x="26" y="66" font-family="{FONT_MONO}" font-size="12.5" fill="{t['fg']}">
-    <tspan fill="{t['green']}" font-weight="700">kanishq@build-lab</tspan><tspan fill="{t['muted']}">:</tspan><tspan fill="{t['blue']}" font-weight="700">~</tspan><tspan fill="{t['muted']}">$ </tspan><tspan>neofetch</tspan>
+  <!-- Command line -->
+  <text x="20" y="62" font-family="{FONT_MONO}" font-size="11.5" fill="{t['fg']}">
+    <tspan fill="{t['green']}" font-weight="700">kanishq@lab</tspan><tspan fill="{t['muted']}">:</tspan><tspan fill="{t['blue']}" font-weight="700">~</tspan><tspan fill="{t['muted']}">$ </tspan><tspan>neofetch --short</tspan>
   </text>
 
-  <!-- ASCII Logo -->
-  {"".join(ascii_svg)}
+  <!-- Crisp Vector KM Monogram Tile (replaces jagged ASCII blocks) -->
+  <g class="pulseLogo" transform="translate(20, 82)">
+    <rect x="0" y="0" width="80" height="80" rx="14" fill="{t['bg']}" stroke="url(#logoGrad)" stroke-width="2"/>
+    <path d="M20 22 V58 M20 40 L36 22 M26 34 L38 58" fill="none" stroke="{t['cyan']}" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M44 58 V24 L53 42 L62 24 V58" fill="none" stroke="{t['green']}" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <rect x="20" y="172" width="80" height="22" rx="6" fill="{t['bg']}" stroke="{t['border']}"/>
+  <circle cx="31" cy="183" r="3.5" fill="{t['green']}"/>
+  <text x="56" y="186.5" text-anchor="middle" font-family="{FONT_MONO}" font-size="9.5" font-weight="700" fill="{t['fg']}">ONLINE</text>
 
-  <!-- Header & Specs -->
-  <text x="236" y="88" font-family="{FONT_MONO}" font-size="13.5" font-weight="700" fill="{t['green']}">kanishq<tspan fill="{t['muted']}">@</tspan><tspan fill="{t['cyan']}">build-lab</tspan></text>
-  <line x1="236" y1="95" x2="430" y2="95" stroke="{t['border']}"/>
+  <rect x="20" y="202" width="80" height="22" rx="6" fill="{t['bg']}" stroke="{t['border']}"/>
+  <text x="60" y="216.5" text-anchor="middle" font-family="{FONT_MONO}" font-size="9.5" font-weight="600" fill="{t['muted']}">UTC+5:30</text>
+
+  <!-- System Identity & Specs -->
+  <text x="116" y="92" font-family="{FONT_MONO}" font-size="12.5" font-weight="700" fill="{t['green']}">kanishq<tspan fill="{t['muted']}">@</tspan><tspan fill="{t['cyan']}">build-lab</tspan></text>
+  <line x1="116" y1="99" x2="390" y2="99" stroke="{t['border']}"/>
   {"".join(spec_svg)}
 
-  <!-- Color swatches + active prompt -->
+  <!-- Footer prompt & swatches -->
+  <line x1="20" y1="302" x2="390" y2="302" stroke="{t['border']}" stroke-opacity="0.7"/>
+  <text x="20" y="325" font-family="{FONT_MONO}" font-size="11.5" fill="{t['green']}" font-weight="700">kanishq@lab<tspan fill="{t['muted']}">:~$ </tspan></text>
+  <rect class="cur" x="126" y="313" width="7.5" height="14" rx="1.5" fill="{t['cyan']}"/>
   {"".join(swatch_svg)}
-  <text x="26" y="357" font-family="{FONT_MONO}" font-size="12.2" fill="{t['green']}" font-weight="700">kanishq@build-lab<tspan fill="{t['muted']}">:~$ </tspan></text>
-  <rect class="cur" x="182" y="345" width="8" height="15" fill="{t['cyan']}"/>
 </svg>"""
 
 
