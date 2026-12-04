@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 150" width="840" height="150" role="img" aria-label="Open to Full-Stack and iOS Software Engineering roles">
+  <defs>
+    <linearGradient id="otwGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00c2c6"/>
+      <stop offset="50%" stop-color="#3fb950"/>
+      <stop offset="100%" stop-color="#a371f7"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .glow { animation: borderPulse 3.2s ease-in-out infinite; }
+    .ring {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: radar 2.1s ease-out infinite;
+    }
+    .eq {
+      transform-box: fill-box;
+      transform-origin: bottom;
+      animation: bounce 1.2s ease-in-out infinite alternate;
+    }
+    @keyframes borderPulse {
+      0%, 100% { stroke-opacity: 0.55; }
+      50% { stroke-opacity: 1; }
+    }
+    @keyframes radar {
+      0% { transform: scale(0.8); opacity: 0.9; }
+      100% { transform: scale(2.4); opacity: 0; }
+    }
+    @keyframes bounce {
+      0% { transform: scaleY(0.3); }
+      100% { transform: scaleY(1); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .glow, .ring, .eq { animation: none; }
+    }
+  </style>
+
+  <rect x="2" y="2" width="836" height="146" rx="14" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <rect class="glow" x="2" y="2" width="836" height="146" rx="14" fill="none" stroke="url(#otwGrad)" stroke-width="2"/>
+
+  <!-- Status beacon -->
+  <circle class="ring" cx="36" cy="34" r="6" fill="none" stroke="#3fb950" stroke-width="2"/>
+  <circle cx="36" cy="34" r="5" fill="#3fb950"/>
+  <text x="50" y="38.5" font-family="'SFMono-Regular', ui-monospace, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" fill="#3fb950" letter-spacing="0.6">OPEN TO WORK · SDE / FULL-STACK / iOS · REMOTE OR HYBRID</text>
+
+  <!-- Main role headline -->
+  <text x="28" y="76" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="24" font-weight="800" fill="#e6edf3">Full-Stack &amp; Native iOS Software Engineer</text>
+
+  <!-- Skill pills -->
+  <g transform="translate(28, 102)"><rect width="138" height="28" rx="14" fill="#121d28" stroke="#00c2c6" stroke-opacity="0.55"/><text x="69.0" y="18.5" text-anchor="middle" font-family="'SFMono-Regular', ui-monospace, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="600" fill="#e6edf3">Next.js · NestJS</text></g><g transform="translate(174, 102)"><rect width="131" height="28" rx="14" fill="#121d28" stroke="#f0883e" stroke-opacity="0.55"/><text x="65.5" y="18.5" text-anchor="middle" font-family="'SFMono-Regular', ui-monospace, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="600" fill="#e6edf3">Swift · SwiftUI</text></g><g transform="translate(313, 102)"><rect width="160" height="28" rx="14" fill="#121d28" stroke="#58a6ff" stroke-opacity="0.55"/><text x="80.0" y="18.5" text-anchor="middle" font-family="'SFMono-Regular', ui-monospace, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="600" fill="#e6edf3">Postgres · Supabase</text></g><g transform="translate(481, 102)"><rect width="146" height="28" rx="14" fill="#121d28" stroke="#a371f7" stroke-opacity="0.55"/><text x="73.0" y="18.5" text-anchor="middle" font-family="'SFMono-Regular', ui-monospace, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="600" fill="#e6edf3">Docker · K8s · CI</text></g>
+
+  <!-- Right equalizer & CTA -->
+  <rect class="eq" x="744" y="38" width="6" height="38" rx="3" fill="url(#otwGrad)" style="animation-delay:0.0s"/><rect class="eq" x="755" y="38" width="6" height="38" rx="3" fill="url(#otwGrad)" style="animation-delay:-0.18s"/><rect class="eq" x="766" y="38" width="6" height="38" rx="3" fill="url(#otwGrad)" style="animation-delay:-0.36s"/><rect class="eq" x="777" y="38" width="6" height="38" rx="3" fill="url(#otwGrad)" style="animation-delay:-0.54s"/><rect class="eq" x="788" y="38" width="6" height="38" rx="3" fill="url(#otwGrad)" style="animation-delay:-0.72s"/><rect class="eq" x="799" y="38" width="6" height="38" rx="3" fill="url(#otwGrad)" style="animation-delay:-0.9s"/>
+  <text x="812" y="104" text-anchor="end" font-family="'SFMono-Regular', ui-monospace, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="600" fill="#00c2c6">kanishqmehta06@gmail.com ↗</text>
+  <text x="812" y="124" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#8b949e">Click card to get in touch</text>
+</svg>
